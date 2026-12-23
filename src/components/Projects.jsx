@@ -6,6 +6,7 @@ import './Projects.css'
 import webshopImg from '../assets/images/webshop.png'
 import receiptFinderImg from '../assets/images/receipt-finder.PNG'
 import emotionRecognitionImg from '../assets/images/emotion-recognition.png'
+import pontifexAiImg from '../assets/images/pontifex-ai.png'
 
 // Component for project media (image with optional video on hover)
 const ProjectMedia = ({ image, video, title }) => {
@@ -103,9 +104,19 @@ const Projects = () => {
     {
       id: 4,
       title: "PontifexAi",
-      description: "A live translation app that translates speech as it happens. The web version shows a live transcript and supports guest languages.",
+      description: "A live translation app for talks and calls. It translates speech as it happens and shows a live transcript, while guests follow along in their own language with subtitles.",
       technologies: [],
       githubUrl: null, // Repository is private, so a Code link would show visitors a 404
+      liveUrl: null,
+      image: pontifexAiImg,
+      video: null
+    },
+    {
+      id: 5,
+      title: "Pet Finder",
+      description: "A free app that helps people find their lost pets. Owners post a report with photos and where the pet was last seen, and people nearby can see it on a map and message the owner.",
+      technologies: ["React Native", "React", "TypeScript", "Expo", "NativeWind", "Supabase"],
+      githubUrl: null, // Private repository, same as above
       liveUrl: null,
       image: null,
       video: null

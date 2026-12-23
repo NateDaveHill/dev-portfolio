@@ -6,7 +6,8 @@ import './Projects.css'
 import webshopImg from '../assets/images/webshop.png'
 import receiptFinderImg from '../assets/images/receipt-finder.PNG'
 import emotionRecognitionImg from '../assets/images/emotion-recognition.png'
-import pontifexAiImg from '../assets/images/pontifex-ai.png'
+import pontifexAiImg from '../assets/images/pontifexAi.png'
+import petFinderImg from '../assets/images/petFinder.png'
 
 // Component for project media (image with optional video on hover)
 const ProjectMedia = ({ image, video, title }) => {
@@ -104,9 +105,9 @@ const Projects = () => {
     {
       id: 4,
       title: "PontifexAi",
-      description: "A live translation app for talks and calls. It translates speech as it happens and shows a live transcript, while guests follow along in their own language with subtitles.",
-      technologies: [],
-      githubUrl: null, // Repository is private, so a Code link would show visitors a 404
+      description: "This tool is designed and built to help facilitate meeting and calls in multiple different languages. You are able to speak in your mother tongue and anyone can either hear or read what you say in their langauge in real time.",
+      technologies: ["Python"],
+      githubUrl: "https://github.com/NateDaveHill/live-translator-curosr-app",
       liveUrl: null,
       image: pontifexAiImg,
       video: null
@@ -114,11 +115,11 @@ const Projects = () => {
     {
       id: 5,
       title: "Pet Finder",
-      description: "A free app that helps people find their lost pets. Owners post a report with photos and where the pet was last seen, and people nearby can see it on a map and message the owner.",
+      description: "Everyone who has had a pet might have experienced the sleepless nights of running around and trying to find your pet. You hang up posters on sign posts and leave your number for all to find in case they have seen your precious pet.. That is over now as you can easily post a search in Pet Finder for all to find and get in touch with you in case they found your lost pet.",
       technologies: ["React Native", "React", "TypeScript", "Expo", "NativeWind", "Supabase"],
-      githubUrl: null, // Private repository, same as above
-      liveUrl: null,
-      image: null,
+      githubUrl: "https://github.com/NateDaveHill/pet-finder",
+      liveUrl: "https://github.com/NateDaveHill/pet-finder",
+      image: petFinderImg,
       video: null
     }
   ]

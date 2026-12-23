@@ -6,6 +6,8 @@ import './Projects.css'
 import webshopImg from '../assets/images/webshop.png'
 import receiptFinderImg from '../assets/images/receipt-finder.PNG'
 import emotionRecognitionImg from '../assets/images/emotion-recognition.png'
+import pontifexAiImg from '../assets/images/pontifexAi.png'
+import petFinderImg from '../assets/images/petFinder.png'
 
 // Component for project media (image with optional video on hover)
 const ProjectMedia = ({ image, video, title }) => {
@@ -99,6 +101,26 @@ const Projects = () => {
       githubUrl: "https://github.com/NateDaveHill/emotion-detector",
       liveUrl: null,
       image: emotionRecognitionImg,
+      video: null
+    },
+    {
+      id: 4,
+      title: "PontifexAi",
+      description: "This tool is designed and built to help facilitate meeting and calls in multiple different languages. You are able to speak in your mother tongue and anyone can either hear or read what you say in their langauge in real time.",
+      technologies: ["Python"],
+      githubUrl: "https://github.com/NateDaveHill/live-translator-curosr-app",
+      liveUrl: null,
+      image: pontifexAiImg,
+      video: null
+    },
+    {
+      id: 5,
+      title: "Pet Finder",
+      description: "Everyone who has had a pet might have experienced the sleepless nights of running around and trying to find your pet. You hang up posters on sign posts and leave your number for all to find in case they have seen your precious pet.. That is over now as you can easily post a search in Pet Finder for all to find and get in touch with you in case they found your lost pet.",
+      technologies: ["React Native", "React", "TypeScript", "Expo", "NativeWind", "Supabase"],
+      githubUrl: "https://github.com/NateDaveHill/pet-finder",
+      liveUrl: "https://github.com/NateDaveHill/pet-finder",
+      image: petFinderImg,
       video: null
     }
   ]

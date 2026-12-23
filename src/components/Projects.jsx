@@ -109,7 +109,7 @@ const Projects = () => {
       description: "This tool is designed and built to help facilitate meeting and calls in multiple different languages. You are able to speak in your mother tongue and anyone can either hear or read what you say in their langauge in real time.",
       technologies: ["Python"],
       githubUrl: "https://github.com/NateDaveHill/live-translator-curosr-app",
-      liveUrl: null,
+      liveUrl: "https://paradigm-elevation.myshopify.com",
       image: pontifexAiImg,
       video: null
     },
@@ -119,7 +119,7 @@ const Projects = () => {
       description: "Everyone who has had a pet might have experienced the sleepless nights of running around and trying to find your pet. You hang up posters on sign posts and leave your number for all to find in case they have seen your precious pet.. That is over now as you can easily post a search in Pet Finder for all to find and get in touch with you in case they found your lost pet.",
       technologies: ["React Native", "React", "TypeScript", "Expo", "NativeWind", "Supabase"],
       githubUrl: "https://github.com/NateDaveHill/pet-finder",
-      liveUrl: "https://github.com/NateDaveHill/pet-finder",
+      liveUrl: "https://ndh97-pet-finder.expo.app/",
       image: petFinderImg,
       video: null
     }

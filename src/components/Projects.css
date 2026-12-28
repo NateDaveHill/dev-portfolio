@@ -2,6 +2,11 @@
   background: var(--light-bg);
 }
 
+/* Wider than the 1200px used by the other sections */
+.projects .container {
+  max-width: 1500px;
+}
+
 .projects-intro {
   text-align: center;
   font-size: 1.2rem;
@@ -13,11 +18,16 @@
   margin-right: auto;
 }
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+.projects-carousel {
+  display: flex;
   gap: 2.5rem;
-  margin-top: 3rem;
+  margin-top: 2rem;
+  padding: 1rem 0 2.5rem;
+  overflow-x: auto;
+}
+
+.projects-carousel .project-card {
+  flex: 0 0 min(420px, 85%);
 }
 
 .project-card {
@@ -181,9 +191,8 @@
 }
 
 @media (max-width: 768px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
+  .projects-carousel {
+    gap: 1.5rem;
   }
 
   .project-links {

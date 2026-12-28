@@ -1,5 +1,4 @@
-import { motion } from 'framer-motion'
-import { useInView } from 'framer-motion'
+import { motion, useInView, useScroll, useMotionValueEvent } from 'framer-motion'
 import { useRef, useState } from 'react'
 import './Projects.css'
 
@@ -68,6 +67,27 @@ const ProjectMedia = ({ image, video, title }) => {
 const Projects = () => {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: "-100px" })
+
+  const carouselRef = useRef(null)
+  const lastProgress = useRef(0)
+
+  // 0 = section is entering the screen, 1 = section is leaving it
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start 0.7", "end 0.6"]
+  })
+
+  useMotionValueEvent(scrollYProgress, "change", (progress) => {
+    const carousel = carouselRef.current
+    if (!carousel) return
+
+    const maxScroll = carousel.scrollWidth - carousel.clientWidth
+    const distance = (progress - lastProgress.current) * maxScroll
+    if (Math.abs(distance) < 1) return // wait until it's at least 1px
+
+    carousel.scrollLeft += distance
+    lastProgress.current = progress
+  })
 
   // CUSTOMIZATION POINT: Update this array with your actual projects
   // See CUSTOMIZATION_GUIDE.md for detailed instructions
@@ -162,7 +182,8 @@ const Projects = () => {
         </motion.div>
 
         <motion.div
-          className="projects-grid"
+          ref={carouselRef}
+          className="projects-carousel"
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
